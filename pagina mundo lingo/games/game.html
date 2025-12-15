@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Challenge - Mundo Lingo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="game.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="game-page">
+    <!-- Botón de WhatsApp Flotante -->
+    <a href="https://wa.me/573218590424" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Header y Navegación -->
+    <header>
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">
+                <img src="../images/mundo_lingo.png" alt="Mundo Lingo Logo" class="logo-img">
+                <span>Mundo Lingo</span>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="../index.html#cursos">Cursos</a></li>
+                    <li><a href="../index.html#metodologia">Metodología</a></li>
+                    <li><a href="../index.html#profesores">Profesores</a></li>
+                    <li><a href="game.html">Games</a></li>
+                    <li><a href="../index.html#contacto">Contacto</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sección del Juego -->
+    <section class="game-container">
+        <div class="container">
+            <div class="game-header" data-aos="fade-up">
+                <h1><span class="highlight">English</span> Challenge</h1>
+                <p class="section-subtitle">Aprende inglés jugando - ¡Diversión garantizada para todas las edades!</p>
+            </div>
+
+            <!-- Selector de Nivel y Tipo -->
+            <div class="game-controls" data-aos="fade-up" data-aos-delay="200">
+                <div class="control-group">
+                    <label for="ageGroup">Edad:</label>
+                    <select id="ageGroup">
+                        <option value="kids">Niños</option>
+                        <option value="teens">Jóvenes</option>
+                        <option value="adults">Adultos</option>
+                    </select>
+                </div>
+                
+                <div class="control-group">
+                    <label for="level">Nivel:</label>
+                    <select id="level">
+                        <option value="basic">Básico</option>
+                        <option value="intermediate">Intermedio</option>
+                        <option value="advanced">Avanzado</option>
+                    </select>
+                </div>
+                
+                <div class="control-group">
+                    <label for="gameType">Tipo de Juego:</label>
+                    <select id="gameType">
+                        <option value="quiz">Quiz Interactivo</option>
+                        <option value="memory">Memory Game</option>
+                        <option value="drag">Arrastrar y Soltar</option>
+                        <option value="order">Ordenar Frases</option>
+                    </select>
+                </div>
+                
+                <div class="control-group">
+                    <label for="timeLimit">Tiempo:</label>
+                    <select id="timeLimit">
+                        <option value="300" selected>5 minutos</option>
+                        <option value="600">10 minutos</option>
+                        <option value="900">15 minutos</option>
+                        <option value="1200">20 minutos</option>
+                        <option value="1800">30 minutos</option>
+                    </select>
+                </div>
+                
+                <button id="startGame" class="btn btn-primary">
+                    <i class="fas fa-play"></i> Comenzar Juego
+                </button>
+            </div>
+
+            <!-- Estadísticas del Juego -->
+            <div class="game-stats" data-aos="fade-up" data-aos-delay="300">
+                <div class="stat">
+                    <div class="stat-icon">🏆</div>
+                    <div class="stat-content">
+                        <span class="stat-value" id="score">0</span>
+                        <span class="stat-label">Puntos</span>
+                    </div>
+                </div>
+                
+                <div class="stat">
+                    <div class="stat-icon">⭐</div>
+                    <div class="stat-content">
+                        <span class="stat-value" id="streak">0</span>
+                        <span class="stat-label">Racha</span>
+                    </div>
+                </div>
+                
+                <div class="stat">
+                    <div class="stat-icon">⏱️</div>
+                    <div class="stat-content">
+                        <span class="stat-value" id="timer">15:00</span>
+                        <span class="stat-label">Tiempo</span>
+                    </div>
+                </div>
+                
+                <div class="stat">
+                    <div class="stat-icon">📊</div>
+                    <div class="stat-content">
+                        <span class="stat-value" id="progress">0/10</span>
+                        <span class="stat-label">Progreso</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Área del Juego -->
+            <div class="game-area" data-aos="fade-up" data-aos-delay="400">
+                <div class="game-instructions" id="instructions">
+                    <h3>Instrucciones</h3>
+                    <p>Selecciona tu edad, nivel y tipo de juego. ¡Comienza a jugar y mejora tu inglés!</p>
+                </div>
+                
+                <!-- Aquí se cargará el juego dinámicamente -->
+                <div class="game-content" id="gameContent">
+                    <div class="game-welcome">
+                        <div class="welcome-icon">🎮</div>
+                        <h3>¡Bienvenido a English Challenge!</h3>
+                        <p>Configura tu juego y haz clic en "Comenzar Juego" para empezar.</p>
+                        <div class="welcome-features">
+                            <div class="feature">
+                                <div class="feature-icon">❓</div>
+                                <h4>Quiz</h4>
+                                <p>100 preguntas de selección múltiple</p>
+                            </div>
+                            <div class="feature">
+                                <div class="feature-icon">🎴</div>
+                                <h4>Memory</h4>
+                                <p>Encuentra pares de cartas iguales</p>
+                            </div>
+                            <div class="feature">
+                                <div class="feature-icon">🖱️</div>
+                                <h4>Drag & Drop</h4>
+                                <p>Arrastra palabras a sus imágenes</p>
+                            </div>
+                            <div class="feature">
+                                <div class="feature-icon">📝</div>
+                                <h4>Ordenar</h4>
+                                <p>Ordena palabras para formar frases</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Feedback del Juego -->
+                <div class="game-feedback">
+                    <div class="feedback-correct" id="correctFeedback">
+                        <i class="fas fa-check-circle"></i>
+                        <span>¡Correcto! +1 punto</span>
+                    </div>
+                    <div class="feedback-incorrect" id="incorrectFeedback">
+                        <i class="fas fa-times-circle"></i>
+                        <span>Incorrecto. Inténtalo de nuevo.</span>
+                    </div>
+                </div>
+                
+                <!-- Botones de Control -->
+                <div class="game-actions">
+                    <button id="nextBtn" class="btn btn-secondary" disabled>
+                        <i class="fas fa-forward"></i> Siguiente
+                    </button>
+                    <button id="newGameBtn" class="btn btn-primary">
+                        <i class="fas fa-redo"></i> Nuevo Juego
+                    </button>
+                    <button id="hintBtn" class="btn btn-secondary">
+                        <i class="fas fa-lightbulb"></i> Pista
+                    </button>
+                </div>
+            </div>
+
+            <!-- Sistema de Medallas -->
+<div class="badges-section" data-aos="fade-up" data-aos-delay="500">
+    <h3>Tu Progreso: <span id="currentPoints">0</span> puntos / 100</h3>
+    <div class="badges-container">
+        <div class="badge" data-points="10">
+            <div class="badge-icon">🥉</div>
+            <span class="badge-title">Bronce</span>
+            <div class="badge-progress">
+                <div class="badge-progress-fill" style="width: 0%"></div>
+            </div>
+            <small class="badge-required">10 puntos</small>
+        </div>
+        <div class="badge" data-points="25">
+            <div class="badge-icon">🥈</div>
+            <span class="badge-title">Plata</span>
+            <div class="badge-progress">
+                <div class="badge-progress-fill" style="width: 0%"></div>
+            </div>
+            <small class="badge-required">25 puntos</small>
+        </div>
+        <div class="badge" data-points="50">
+            <div class="badge-icon">🥇</div>
+            <span class="badge-title">Oro</span>
+            <div class="badge-progress">
+                <div class="badge-progress-fill" style="width: 0%"></div>
+            </div>
+            <small class="badge-required">50 puntos</small>
+        </div>
+        <div class="badge" data-points="100">
+            <div class="badge-icon">🏆</div>
+            <span class="badge-title">Copa Mundo Lingo</span>
+            <div class="badge-progress">
+                <div class="badge-progress-fill" style="width: 0%"></div>
+            </div>
+            <small class="badge-required">100 puntos</small>
+        </div>
+    </div>
+    
+    <div class="next-badge-info">
+        <span id="nextBadgeText">¡Consigue 10 puntos para la medalla de Bronce!</span>
+    </div>
+</div>
+                
+                <div class="next-badge-info">
+                    <span id="nextBadgeText">¡Consigue 10 puntos para la medalla de Bronce!</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="../images/mundo_lingo.png" alt="Mundo Lingo Logo" class="logo-img">
+                        <h3>Mundo Lingo</h3>
+                    </div>
+                    <p>Academia de inglés con metodologías innovadoras adaptadas a cada etapa de aprendizaje.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Programas</h3>
+                    <ul>
+                        <li><a href="../kids.html">Kids Adventure</a></li>
+                        <li><a href="../teens.html">Teen Connect</a></li>
+                        <li><a href="../adults.html">Adult Pro</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="../index.html#metodologia">Metodología</a></li>
+                        <li><a href="../index.html#profesores">Profesores</a></li>
+                        <li><a href="game.html">Games</a></li>
+                        <li><a href="../index.html#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Mundo Lingo English School. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../script.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>

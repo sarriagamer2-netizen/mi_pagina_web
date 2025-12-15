@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test JSON Load</title>
+</head>
+<body>
+    <h1>Test de Carga de JSON</h1>
+    <div id="result"></div>
+    
+    <script>
+        async function testJSONLoad() {
+            const resultDiv = document.getElementById('result');
+            const testPaths = [
+                'data.json',
+                './data.json',
+                '../data.json',
+                'game/data.json',
+                window.location.pathname.replace('test.html', 'data.json'),
+                window.location.pathname.replace('/test.html', '/data.json')
+            ];
+            
+            resultDiv.innerHTML = '<h2>Probando rutas...</h2>';
+            
+            for (const path of testPaths) {
+                try {
+                    resultDiv.innerHTML += `<p>Probando: <code>${path}</code>...</p>`;
+                    const response = await fetch(path);
+                    
+                    if (response.ok) {
+                        const data = await response.json();
+                        resultDiv.innerHTML += `
+                            <div style="background: #4CAF50; color: white; padding: 10px; margin: 10px 0; border-radius: 5px;">
+                                ✅ <strong>¡ÉXITO!</strong> JSON cargado desde: ${response.url}
+                            </div>
+                            <pre style="background: #f4f4f4; padding: 10px; border-radius: 5px;">${JSON.stringify(data.quiz?.kids?.basic?.slice(0, 3) || 'No hay datos', null, 2)}</pre>
+                        `;
+                        return;
+                    } else {
+                        resultDiv.innerHTML += `<p style="color: orange;">⚠️ No encontrado (status: ${response.status})</p>`;
+                    }
+                } catch (error) {
+                    resultDiv.innerHTML += `<p style="color: red;">❌ Error: ${error.message}</p>`;
+                }
+            }
+            
+            resultDiv.innerHTML += `
+                <div style="background: #f44336; color: white; padding: 20px; margin: 20px 0; border-radius: 5px;">
+                    <h3>❌ No se pudo cargar el JSON desde ninguna ruta</h3>
+                    <p>URL actual: ${window.location.href}</p>
+                    <p>Pathname: ${window.location.pathname}</p>
+                </div>
+            `;
+        }
+        
+        testJSONLoad();
+    </script>
+</body>
+</html>

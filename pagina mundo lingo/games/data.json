@@ -1,0 +1,531 @@
+{
+  "quiz": {
+    "kids": {
+      "basic": [
+        {
+          "question": "¿Qué color es el sol?",
+          "options": ["Red", "Yellow", "Blue", "Green"],
+          "correct": 1,
+          "type": "colors",
+          "language": "es",
+          "hint": "El sol es amarillo"
+        },
+        {
+          "question": "¿Qué animal dice 'miau'?",
+          "options": ["Dog", "Cat", "Cow", "Bird"],
+          "correct": 1,
+          "type": "animals",
+          "language": "es",
+          "hint": "El gato dice miau"
+        },
+        {
+          "question": "¿Cómo se dice 'manzana' en inglés?",
+          "options": ["Apple", "Orange", "Banana", "Grape"],
+          "correct": 0,
+          "type": "food",
+          "language": "es"
+        },
+        {
+          "question": "¿Qué número es 'three'?",
+          "options": ["1", "2", "3", "4"],
+          "correct": 2,
+          "type": "numbers",
+          "language": "es"
+        },
+        {
+          "question": "¿Qué hace el perro?",
+          "options": ["Meow", "Woof", "Moo", "Tweet"],
+          "correct": 1,
+          "type": "animals",
+          "language": "es"
+        },
+        {
+          "question": "¿Qué color es la hierba?",
+          "options": ["Red", "Yellow", "Blue", "Green"],
+          "correct": 3,
+          "type": "colors",
+          "language": "es"
+        },
+        {
+          "question": "¿Cuál es tu nombre? (en inglés)",
+          "options": ["What is your name?", "How are you?", "Where are you?", "What time is it?"],
+          "correct": 0,
+          "type": "phrases",
+          "language": "es"
+        },
+        {
+          "question": "¿Cómo se dice 'rojo' en inglés?",
+          "options": ["Blue", "Green", "Red", "Yellow"],
+          "correct": 2,
+          "type": "colors",
+          "language": "es"
+        },
+        {
+          "question": "¿Qué animal vive en el agua?",
+          "options": ["Cat", "Dog", "Fish", "Bird"],
+          "correct": 2,
+          "type": "animals",
+          "language": "es"
+        },
+        {
+          "question": "¿Qué fruta es amarilla?",
+          "options": ["Apple", "Banana", "Grape", "Strawberry"],
+          "correct": 1,
+          "type": "food",
+          "language": "es"
+        }
+      ],
+      "intermediate": [
+        {
+          "question": "The sun is yellow. ¿Qué significa 'yellow'?",
+          "options": ["Rojo", "Amarillo", "Azul", "Verde"],
+          "correct": 1,
+          "type": "colors",
+          "language": "mixed"
+        },
+        {
+          "question": "I have a pet that says 'meow'. ¿Qué animal es?",
+          "options": ["Perro", "Gato", "Vaca", "Pájaro"],
+          "correct": 1,
+          "type": "animals",
+          "language": "mixed"
+        },
+        {
+          "question": "What is your name? (¿Qué significa?)",
+          "options": ["¿Cómo estás?", "¿Cuál es tu nombre?", "¿Dónde vives?", "¿Qué hora es?"],
+          "correct": 1,
+          "type": "phrases",
+          "language": "mixed"
+        },
+        {
+          "question": "El perro dice 'woof'. The dog says ___",
+          "options": ["Meow", "Woof", "Moo", "Tweet"],
+          "correct": 1,
+          "type": "animals",
+          "language": "mixed"
+        },
+        {
+          "question": "Three plus two equals five. 3 + 2 = ___",
+          "options": ["4", "5", "6", "7"],
+          "correct": 1,
+          "type": "numbers",
+          "language": "mixed"
+        },
+        {
+          "question": "I eat an apple for breakfast. Yo como una ___ en el desayuno",
+          "options": ["Naranja", "Manzana", "Pera", "Uva"],
+          "correct": 1,
+          "type": "food",
+          "language": "mixed"
+        },
+        {
+          "question": "The sky is blue. El cielo es ___",
+          "options": ["Rojo", "Azul", "Verde", "Amarillo"],
+          "correct": 1,
+          "type": "colors",
+          "language": "mixed"
+        },
+        {
+          "question": "My mother is in the kitchen. Mi madre está en ___",
+          "options": ["El baño", "La cocina", "El dormitorio", "El jardín"],
+          "correct": 1,
+          "type": "family",
+          "language": "mixed"
+        },
+        {
+          "question": "I go to school every day. Yo voy a la ___ todos los días",
+          "options": ["Tienda", "Escuela", "Biblioteca", "Farmacia"],
+          "correct": 1,
+          "type": "routine",
+          "language": "mixed"
+        },
+        {
+          "question": "It's raining today. Hoy está ___",
+          "options": ["Soleado", "Nublado", "Lloviendo", "Ventoso"],
+          "correct": 2,
+          "type": "weather",
+          "language": "mixed"
+        }
+      ],
+      "advanced": [
+        {
+          "question": "What is the color of the sun?",
+          "options": ["Red", "Yellow", "Blue", "Green"],
+          "correct": 1,
+          "type": "colors",
+          "language": "en"
+        },
+        {
+          "question": "Which animal makes the sound 'meow'?",
+          "options": ["Dog", "Cat", "Cow", "Bird"],
+          "correct": 1,
+          "type": "animals",
+          "language": "en"
+        },
+        {
+          "question": "How do you say 'manzana' in English?",
+          "options": ["Apple", "Orange", "Banana", "Grape"],
+          "correct": 0,
+          "type": "food",
+          "language": "en"
+        },
+        {
+          "question": "What number comes after two?",
+          "options": ["One", "Two", "Three", "Four"],
+          "correct": 2,
+          "type": "numbers",
+          "language": "en"
+        },
+        {
+          "question": "Where do fish live?",
+          "options": ["In the sky", "In the water", "In the forest", "In the desert"],
+          "correct": 1,
+          "type": "animals",
+          "language": "en"
+        },
+        {
+          "question": "What do you use to write?",
+          "options": ["A pen", "A spoon", "A plate", "A chair"],
+          "correct": 0,
+          "type": "objects",
+          "language": "en"
+        },
+        {
+          "question": "Which is a fruit?",
+          "options": ["Carrot", "Bread", "Apple", "Cheese"],
+          "correct": 2,
+          "type": "food",
+          "language": "en"
+        },
+        {
+          "question": "What is the opposite of 'big'?",
+          "options": ["Large", "Small", "Tall", "Short"],
+          "correct": 1,
+          "type": "opposites",
+          "language": "en"
+        },
+        {
+          "question": "How many days are in a week?",
+          "options": ["5", "6", "7", "8"],
+          "correct": 2,
+          "type": "time",
+          "language": "en"
+        },
+        {
+          "question": "Which season comes after winter?",
+          "options": ["Spring", "Summer", "Autumn", "Winter"],
+          "correct": 0,
+          "type": "seasons",
+          "language": "en"
+        }
+      ]
+    },
+    "teens": {
+      "basic": [
+        {
+          "question": "¿Qué significa 'hello'?",
+          "options": ["Adiós", "Hola", "Gracias", "Por favor"],
+          "correct": 1,
+          "type": "greetings",
+          "language": "es"
+        },
+        {
+          "question": "¿Cómo se dice 'escuela' en inglés?",
+          "options": ["House", "School", "Car", "Book"],
+          "correct": 1,
+          "type": "places",
+          "language": "es"
+        }
+      ],
+      "intermediate": [
+        {
+          "question": "I go to school every day. ¿Qué significa 'every day'?",
+          "options": ["A veces", "Nunca", "Todos los días", "Raramente"],
+          "correct": 2,
+          "type": "adverbs",
+          "language": "mixed"
+        }
+      ],
+      "advanced": [
+        {
+          "question": "What is the past tense of 'go'?",
+          "options": ["Goed", "Went", "Gone", "Going"],
+          "correct": 1,
+          "type": "verbs",
+          "language": "en"
+        }
+      ]
+    },
+    "adults": {
+      "basic": [
+        {
+          "question": "¿Cómo se dice 'reunión' en inglés?",
+          "options": ["Meeting", "Office", "Email", "Report"],
+          "correct": 0,
+          "type": "business",
+          "language": "es"
+        }
+      ],
+      "intermediate": [
+        {
+          "question": "I will attend the meeting. ¿Qué significa 'attend'?",
+          "options": ["Organizar", "Cancelar", "Asistir", "Posponer"],
+          "correct": 2,
+          "type": "business",
+          "language": "mixed"
+        }
+      ],
+      "advanced": [
+        {
+          "question": "What does 'deadline' mean in business context?",
+          "options": ["Start time", "Meeting time", "Due date", "Break time"],
+          "correct": 2,
+          "type": "business",
+          "language": "en"
+        }
+      ]
+    }
+  },
+  "memory": {
+    "kids": {
+      "basic": [
+        {"word": "Apple", "image": "🍎", "translation": "Manzana"},
+        {"word": "Cat", "image": "🐱", "translation": "Gato"},
+        {"word": "Dog", "image": "🐶", "translation": "Perro"},
+        {"word": "Sun", "image": "☀️", "translation": "Sol"},
+        {"word": "Book", "image": "📖", "translation": "Libro"},
+        {"word": "House", "image": "🏠", "translation": "Casa"}
+      ],
+      "intermediate": [
+        {"word": "Red", "image": "🔴", "translation": "Rojo"},
+        {"word": "Blue", "image": "🔵", "translation": "Azul"},
+        {"word": "Green", "image": "🟢", "translation": "Verde"},
+        {"word": "Yellow", "image": "🟡", "translation": "Amarillo"},
+        {"word": "One", "image": "1️⃣", "translation": "Uno"},
+        {"word": "Two", "image": "2️⃣", "translation": "Dos"}
+      ],
+      "advanced": [
+        {"word": "Family", "image": "👨‍👩‍👧‍👦"},
+        {"word": "School", "image": "🏫"},
+        {"word": "Friend", "image": "👫"},
+        {"word": "Teacher", "image": "👩‍🏫"},
+        {"word": "Student", "image": "👨‍🎓"},
+        {"word": "Learning", "image": "📚"}
+      ]
+    },
+    "teens": {
+      "basic": [
+        {"word": "Study", "image": "📚", "translation": "Estudiar"},
+        {"word": "Phone", "image": "📱", "translation": "Teléfono"}
+      ],
+      "intermediate": [
+        {"word": "Science", "image": "🔬", "translation": "Ciencia"},
+        {"word": "Math", "image": "➕", "translation": "Matemáticas"}
+      ],
+      "advanced": [
+        {"word": "Future", "image": "🚀"},
+        {"word": "Success", "image": "⭐"}
+      ]
+    },
+    "adults": {
+      "basic": [
+        {"word": "Meeting", "image": "🤝", "translation": "Reunión"},
+        {"word": "Email", "image": "📧", "translation": "Correo"}
+      ],
+      "intermediate": [
+        {"word": "Presentation", "image": "📊", "translation": "Presentación"},
+        {"word": "Budget", "image": "💰", "translation": "Presupuesto"}
+      ],
+      "advanced": [
+        {"word": "Management", "image": "👨‍💼"},
+        {"word": "Strategy", "image": "♟️"}
+      ]
+    }
+  },
+  "drag": {
+    "kids": {
+      "basic": [
+        {
+          "question": "Une las palabras en español con las imágenes:",
+          "items": [
+            {"text": "Manzana", "target": "🍎", "translation": "Apple"},
+            {"text": "Gato", "target": "🐱", "translation": "Cat"},
+            {"text": "Perro", "target": "🐶", "translation": "Dog"},
+            {"text": "Sol", "target": "☀️", "translation": "Sun"}
+          ]
+        }
+      ],
+      "intermediate": [
+        {
+          "question": "Match English words with pictures:",
+          "items": [
+            {"text": "Apple", "target": "🍎", "translation": "Manzana"},
+            {"text": "Cat", "target": "🐱", "translation": "Gato"}
+          ]
+        }
+      ],
+      "advanced": [
+        {
+          "question": "Match the words with corresponding images:",
+          "items": [
+            {"text": "Apple", "target": "🍎"},
+            {"text": "Cat", "target": "🐱"},
+            {"text": "Dog", "target": "🐶"},
+            {"text": "Sun", "target": "☀️"}
+          ]
+        }
+      ]
+    },
+    "teens": {
+      "basic": [
+        {
+          "question": "Une las palabras en español:",
+          "items": [
+            {"text": "Estudiar", "target": "📚", "translation": "Study"},
+            {"text": "Teléfono", "target": "📱", "translation": "Phone"}
+          ]
+        }
+      ],
+      "intermediate": [
+        {
+          "question": "Match school subjects:",
+          "items": [
+            {"text": "Math", "target": "➕", "translation": "Matemáticas"},
+            {"text": "Science", "target": "🔬", "translation": "Ciencia"}
+          ]
+        }
+      ],
+      "advanced": [
+        {
+          "question": "Match academic terms:",
+          "items": [
+            {"text": "Research", "target": "🔍"},
+            {"text": "Exam", "target": "📝"}
+          ]
+        }
+      ]
+    },
+    "adults": {
+      "basic": [
+        {
+          "question": "Une las palabras de oficina en español:",
+          "items": [
+            {"text": "Reunión", "target": "🤝", "translation": "Meeting"},
+            {"text": "Correo", "target": "📧", "translation": "Email"}
+          ]
+        }
+      ],
+      "intermediate": [
+        {
+          "question": "Match business terms:",
+          "items": [
+            {"text": "Presentation", "target": "📊", "translation": "Presentación"},
+            {"text": "Deadline", "target": "⏰", "translation": "Fecha límite"}
+          ]
+        }
+      ],
+      "advanced": [
+        {
+          "question": "Match professional terms:",
+          "items": [
+            {"text": "Management", "target": "👨‍💼"},
+            {"text": "Strategy", "target": "♟️"}
+          ]
+        }
+      ]
+    }
+  },
+  "order": {
+    "kids": {
+      "basic": [
+        {
+          "question": "Ordena: 'Yo manzana tengo una' (en inglés)",
+          "words": ["I", "have", "a", "apple"],
+          "correct": ["I", "have", "a", "apple"],
+          "translation": "Tengo una manzana",
+          "language": "es"
+        },
+        {
+          "question": "Ordena: 'El gato negro es' (en inglés)",
+          "words": ["The", "cat", "is", "black"],
+          "correct": ["The", "cat", "is", "black"],
+          "translation": "El gato es negro",
+          "language": "es"
+        }
+      ],
+      "intermediate": [
+        {
+          "question": "Order: 'I have a red ball'",
+          "words": ["I", "have", "a", "red", "ball"],
+          "correct": ["I", "have", "a", "red", "ball"],
+          "translation": "Tengo una pelota roja",
+          "language": "mixed"
+        }
+      ],
+      "advanced": [
+        {
+          "question": "Order the sentence: 'The big dog runs fast in the park'",
+          "words": ["The", "big", "dog", "runs", "fast", "in", "the", "park"],
+          "correct": ["The", "big", "dog", "runs", "fast", "in", "the", "park"],
+          "language": "en"
+        }
+      ]
+    },
+    "teens": {
+      "basic": [
+        {
+          "question": "Ordena: 'Ella inglés estudia' (en inglés)",
+          "words": ["She", "studies", "English"],
+          "correct": ["She", "studies", "English"],
+          "translation": "Ella estudia inglés",
+          "language": "es"
+        }
+      ],
+      "intermediate": [
+        {
+          "question": "Order: 'I will visit my friend tomorrow'",
+          "words": ["I", "will", "visit", "my", "friend", "tomorrow"],
+          "correct": ["I", "will", "visit", "my", "friend", "tomorrow"],
+          "translation": "Visitaré a mi amigo mañana",
+          "language": "mixed"
+        }
+      ],
+      "advanced": [
+        {
+          "question": "Order the complex sentence: 'Despite the heavy rain, we decided to continue our journey'",
+          "words": ["Despite", "the", "heavy", "rain", "we", "decided", "to", "continue", "our", "journey"],
+          "correct": ["Despite", "the", "heavy", "rain", "we", "decided", "to", "continue", "our", "journey"],
+          "language": "en"
+        }
+      ]
+    },
+    "adults": {
+      "basic": [
+        {
+          "question": "Ordena: 'Yo asistiré reunión la a' (en inglés)",
+          "words": ["I", "will", "attend", "the", "meeting"],
+          "correct": ["I", "will", "attend", "the", "meeting"],
+          "translation": "Asistiré a la reunión",
+          "language": "es"
+        }
+      ],
+      "intermediate": [
+        {
+          "question": "Order: 'Please send me the report by Friday'",
+          "words": ["Please", "send", "me", "the", "report", "by", "Friday"],
+          "correct": ["Please", "send", "me", "the", "report", "by", "Friday"],
+          "translation": "Por favor envíame el reporte para el viernes",
+          "language": "mixed"
+        }
+      ],
+      "advanced": [
+        {
+          "question": "Order the formal business sentence: 'In accordance with the company policy, all employees must complete the training by the end of the month'",
+          "words": ["In", "accordance", "with", "the", "company", "policy", "all", "employees", "must", "complete", "the", "training", "by", "the", "end", "of", "the", "month"],
+          "correct": ["In", "accordance", "with", "the", "company", "policy", "all", "employees", "must", "complete", "the", "training", "by", "the", "end", "of", "the", "month"],
+          "language": "en"
+        }
+      ]
+    }
+  }
+}

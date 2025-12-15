@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo Lingo - English School</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Botón de WhatsApp Flotante -->
+    <a href="https://wa.me/573218590424" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Iconos de Redes Sociales Flotantes -->
+    <!-- Se generan automáticamente con JavaScript -->
+
+    <!-- Header y Navegación -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/mundo_lingo.png" alt="Mundo Lingo Logo" class="logo-img">
+                <span>Mundo Lingo</span>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#cursos">Cursos</a></li>
+                    <li><a href="#metodologia">Metodología</a></li>
+                    <li><a href="#profesores">Profesores</a></li>
+                    <li><a href="games/game.html">Juegos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section con Slider -->
+    <section id="inicio" class="hero">
+        <div class="slider">
+            <!-- Las imágenes se cargarán dinámicamente desde JavaScript -->
+        </div>
+        <div class="hero-cta">
+            <div class="cta-content">
+                <h1 data-aos="fade-up">Transforma tu inglés con <span class="highlight">Mundo Lingo</span></h1>
+                <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">Metodologías innovadoras adaptadas a cada etapa de aprendizaje</p>
+                <div class="cta-buttons" data-aos="fade-up" data-aos-delay="400">
+                    <a href="#cursos" class="btn btn-primary pulse-animation">Ver Cursos</a>
+                    <a href="#metodologia" class="btn btn-secondary">Conocer Método</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Selector de Grupo de Edad -->
+    <section class="age-selector" id="cursos">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-aos="fade-up">Programas para <span class="highlight">cada etapa</span></h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">Selecciona tu grupo de edad para descubrir la experiencia de aprendizaje perfecta para ti</p>
+            </div>
+            <div class="age-cards">
+                <div class="age-card" data-age="kids" data-aos="zoom-in" data-aos-delay="0">
+                    <div class="age-icon">👧</div>
+                    <h3>Niños (5-12 años)</h3>
+                    <p>Aprendizaje a través de juegos, cuentos y actividades interactivas</p>
+                    <a href="kids.html" class="btn-age-selector">Explorar Programa</a>
+                </div>
+                <div class="age-card" data-age="teens" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="age-icon">🎓</div>
+                    <h3>Adolescentes (13-17 años)</h3>
+                    <p>Enfoque dinámico con tecnología y contenido relevante para jóvenes</p>
+                    <a href="teens.html" class="btn-age-selector">Ver Programa</a>
+                </div>
+                <div class="age-card" data-age="adults" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="age-icon">💼</div>
+                    <h3>Adultos (18+ años)</h3>
+                    <p>Programas profesionales y conversacionales para objetivos específicos</p>
+                    <a href="adults.html" class="btn-age-selector">Conocer Más</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Metodología General -->
+    <section id="metodologia" class="methodology-interactive">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-aos="fade-up">Nuestra <span class="highlight">Metodología</span></h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">Donde la tecnología, la gamificación y la inmersión se unen para crear experiencias únicas de aprendizaje</p>
+            </div>
+            
+            <div class="methodology-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn" data-tab="gamification">Gamificación</button>
+                    <button class="tab-btn active" data-tab="immersion">Inmersión</button>
+                    <button class="tab-btn" data-tab="technology">Tecnología</button>
+                </div>
+                
+                <div class="tab-content">
+                    <div class="tab-pane" id="gamification">
+                        <div class="tab-grid">
+                            <div class="tab-text">
+                                <h3>Gamificación del Aprendizaje</h3>
+                                <p>Incorporamos elementos de juego en el proceso educativo para aumentar la motivación y el compromiso de los estudiantes.</p>
+                                <ul>
+                                    <li>✅ Sistema de recompensas y logros</li>
+                                    <li>✅ Progresión por niveles de dificultad</li>
+                                    <li>✅ Desafíos y misiones de aprendizaje</li>
+                                    <li>✅ Retroalimentación inmediata</li>
+                                </ul>
+                                <div class="cta-mini">
+                                    <p>Aplicado especialmente en nuestro programa Kids Adventure</p>
+                                </div>
+                            </div>
+                            <div class="tab-visual">
+                                <div class="methodology-visual">
+                                    <div class="visual-item">🏆 Sistema de Logros</div>
+                                    <div class="visual-item">📈 Progreso Visual</div>
+                                    <div class="visual-item">🎯 Desafíos Diarios</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane active" id="immersion">
+                        <div class="tab-grid">
+                            <div class="tab-text">
+                                <h3>Inmersión Lingüística</h3>
+                                <p>Creemos que para dominar un idioma, debes vivirlo. Por eso ofrecemos experiencias auténticas de inmersión.</p>
+                                <ul>
+                                    <li>🌎 Contextos culturales reales</li>
+                                    <li>🎭 Role-playing situacional</li>
+                                    <li>💬 Conversaciones con nativos</li>
+                                    <li>📚 Contenido multimedia original</li>
+                                </ul>
+                                <div class="cta-mini">
+                                    <p>Implementado en todos nuestros programas según la edad</p>
+                                </div>
+                            </div>
+                            <div class="tab-visual">
+                                <div class="methodology-visual">
+                                    <div class="visual-item">🗣️ Conversación Real</div>
+                                    <div class="visual-item">🌍 Contextos Culturales</div>
+                                    <div class="visual-item">🎬 Contenido Auténtico</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane" id="technology">
+                        <div class="tab-grid">
+                            <div class="tab-text">
+                                <h3>Tecnología Educativa</h3>
+                                <p>Utilizamos herramientas tecnológicas avanzadas para potenciar el aprendizaje y hacerlo más accesible.</p>
+                                <ul>
+                                    <li>🤖 Plataformas adaptativas</li>
+                                    <li>📱 Aplicaciones móviles</li>
+                                    <li>🎧 Herramientas de pronunciación</li>
+                                    <li>📊 Seguimiento inteligente</li>
+                                </ul>
+                                <div class="cta-mini">
+                                    <p>Integrado especialmente en programas para adolescentes y adultos</p>
+                                </div>
+                            </div>
+                            <div class="tab-visual">
+                                <div class="methodology-visual">
+                                    <div class="visual-item">📱 App Móvil</div>
+                                    <div class="visual-item">🤖 IA Adaptativa</div>
+                                    <div class="visual-item">📊 Analytics</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección del Juego Interactivo -->
+    <section id="juego" class="game-preview">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-aos="fade-up">Aprende Jugando con <span class="highlight">English Challenge</span></h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">Disfruta de nuestros juegos interactivos diseñados para cada edad y nivel</p>
+            </div>
+            
+            <div class="game-preview-grid">
+                <div class="game-preview-card" data-aos="zoom-in" data-aos-delay="0">
+                    <div class="game-preview-icon">🎮</div>
+                    <h3>Quiz Interactivo</h3>
+                    <p>Pon a prueba tus conocimientos con preguntas de opción múltiple</p>
+                    <a href="games/game.html?type=quiz" class="btn btn-primary">Jugar Ahora</a>
+                </div>
+                
+                <div class="game-preview-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="game-preview-icon">🧩</div>
+                    <h3>Memory Game</h3>
+                    <p>Encuentra las parejas y mejora tu vocabulario inglés</p>
+                    <a href="games/game.html?type=memory" class="btn btn-primary">Jugar Ahora</a>
+                </div>
+                
+                <div class="game-preview-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="game-preview-icon">🎯</div>
+                    <h3>Ordenar Frases</h3>
+                    <p>Aprende gramática ordenando palabras para formar oraciones</p>
+                    <a href="games/game.html?type=order" class="btn btn-primary">Jugar Ahora</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Profesores -->
+    <section id="profesores" class="teachers">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-aos="fade-up">Nuestro <span class="highlight">Equipo Docente</span></h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">Profesionales calificados y especializados en cada grupo de edad</p>
+            </div>
+            <div class="teachers-grid">
+                <!-- Los profesores se cargarán dinámicamente desde JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-aos="fade-up">Comienza Tu <span class="highlight">Journey</span></h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">¿Listo para transformar tu inglés? Contáctanos y te ayudaremos a elegir el programa perfecto</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Información de Contacto</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Dirección</h4>
+                            <p>Carrera 1a # 5 - 25</p>
+                            <p>Barrio Aguablanca, Pitalito - Huila</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+57 321 8590424</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@mundolingo.com.co</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Horarios de Atención</h4>
+                            <p>Lunes a Viernes: 8:00 - 18:00<br>Sábados: 9:00 - 14:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <input type="text" placeholder="Nombre completo" required>
+                        <input type="email" placeholder="Correo electrónico" required>
+                        <input type="tel" placeholder="Teléfono">
+                        <select id="programSelect" required>
+                            <option value="">Selecciona programa de interés</option>
+                            <option value="kids">Kids Adventure (5-12 años)</option>
+                            <option value="teens">Teen Connect (13-17 años)</option>
+                            <option value="adults">Adult Pro (18+ años)</option>
+                        </select>
+                        <textarea placeholder="Cuéntanos tus objetivos..." rows="5" required></textarea>
+                        <button type="submit" class="btn btn-primary">Enviar Consulta</button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Mapa de Google Maps -->
+            <div class="map-section" data-aos="fade-up">
+
+                <div class="map-info">
+                    <h3>¿Cómo llegar a&nbsp;<span class="highlight">Mundo Lingo</span>?</h3>
+                </div>
+
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3987.7408712834003!2d-76.04671682522132!3d1.849034898134067!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e250b5e3634653b%3A0xc0db90a1164d690a!2sMundo%20Lingo%20English%20School!5e0!3m2!1ses!2sco!4v1764302552059!5m2!1ses!2sco" 
+                        class="map-iframe"
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="images/mundo_lingo.png" alt="Mundo Lingo Logo" class="logo-img">
+                        <h3>Mundo Lingo</h3>
+                    </div>
+                    <p>Academia de inglés con metodologías innovadoras adaptadas a cada etapa de aprendizaje.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Programas</h3>
+                    <ul>
+                        <li><a href="kids.html">Kids Adventure</a></li>
+                        <li><a href="teens.html">Teen Connect</a></li>
+                        <li><a href="adults.html">Adult Pro</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#metodologia">Metodología</a></li>
+                        <li><a href="#profesores">Profesores</a></li>
+                        <li><a href="#juego">Games</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Suscríbete para recibir noticias y promociones.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Tu email" required>
+                        <button type="submit" class="btn">Suscribirse</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Mundo Lingo English School. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
